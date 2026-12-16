@@ -1,0 +1,20 @@
+# Camino Network
+
+> Camino Network was a Layer 1 blockchain for the travel industry. It was initiated in 2021 by Chain4Travel AG, launched its mainnet in 2023 and was validated by travel and travel-tech companies whose business identity was verified on-chain. Its main application was Camino Messenger, a protocol for business-to-business travel distribution. This website keeps the history of the project and the technical reference material published for it.
+
+## Pages
+
+- [History](https://camino.network/history/): timeline 2021-2026 with the project documents, highlights, partners and pilots, the 2025 roadmap, the milestones of 2025 and 2026, and events.
+- [Resources & tools](https://camino.network/developer/): network parameters, source code, published tools and endpoints, how validation worked, CAM token supply and documents, Camino Messenger and brand assets.
+- [Imprint](https://camino.network/imprint/): legal information about this website.
+
+## Documents
+
+- [Litepaper, June 2022](https://camino.network/static/docs/Chain4Travel_Litepaper_June.pdf)
+- [Security audit report by Hexens, 2023](https://camino.network/static/docs/Camino_Network_Audit_Report.pdf)
+- [Whitepaper, 2024](https://camino.network/static/docs/Camino_Paper.pdf)
+- [MiCA white paper, dated 5 March 2025, published April 2025](https://camino.network/static/docs/Camino_Network_Whitepaper.pdf)
+
+## Source code
+
+- [github.com/chain4travel](https://github.com/chain4travel)

@@ -1,19 +1,14 @@
 ---
 title: Page not found
-description: The content you are searching for does not exist.
+description: The requested page does not exist on this website.
 layout: default
 permalink: 404.html
 noindex: true
 eleventyExcludeFromCollections: true
 ---
 
-<div class="container flex flex-col items-center justify-center min-h-screen mx-auto text-center">
-    {% image "./src/static/images/cardImages/cardimage01.png", "Fast transaction processes", "", "hover:scale-110 transition-all mt-4 mb-4 max-h-64 w-auto mx-auto" %}
-    <h2 class="mb-0">
-        Page not found
-    </h2>
-    <p class="mt-4 text-gray-300">
-        The content you are searching for does not exist.
-    </p>
-    <a href="/" class="mt-8 button" type="submit">Back to homepage</a>
+<div class="max-w-screen-md px-8 mx-auto md:px-4 py-24 md:py-32">
+    <h1 class="text-4xl md:text-6xl font-headline font-medium">Page not found</h1>
+    <p class="mt-6 text-gray-300">The requested page does not exist on this website.</p>
+    <p class="mt-6 text-gray-300"><a class="text-caminoSky hover:underline" href="/">Home</a> · <a class="text-caminoSky hover:underline" href="/history/">History</a> · <a class="text-caminoSky hover:underline" href="/developer/">Resources &amp; tools</a></p>
 </div>

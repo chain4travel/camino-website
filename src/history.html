@@ -1,163 +1,339 @@
 ---
-title:          "Camino Network history"
-description:    Timeline of Camino Network from 2021, with the events and hackathons around it and the June 2026 statement of the Camino Network Foundation.
+date:           Last Modified
+title:          "History of Camino Network, 2021-2026"
+description:    "Camino Network was a Layer 1 blockchain for the travel industry, launched in 2023. The story of the project: timeline, documents, partners and pilots, roadmaps and events."
 layout:         default
 placement:      history
-keywords:       Camino Network, history, timeline
 ---
+{% set fileIcon %}<svg class="inline-block w-5 h-5 mr-1.5 -mt-1 text-caminoSky" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z"/></svg>{% endset %}
 
-<div class="hero-new">
-    <div class="flex flex-col md:flex-row w-full items-center" data-sal="zoom-out">
-        <div class="text-center md:text-left w-full" data-sal="zoom-out" data-sal-delay="250">
-            <div class="text-caminoSky uppercase font-headline text-base md:text-xl font-medium tracking-widest">
-                History
+<div class="relative">
+    <div class="max-w-screen-md px-8 mx-auto md:px-4 pt-12 md:pt-24">
+        <div class="text-caminoSky uppercase font-headline text-sm md:text-base font-medium tracking-widest">History</div>
+        <h1 class="mt-3 text-4xl md:text-6xl font-headline font-medium">Camino Network <span class="whitespace-nowrap text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">2021-2026</span></h1>
+        <p class="mt-8 text-base md:text-lg text-gray-300">Camino Network was a Layer 1 blockchain for the travel industry. It was initiated in 2021 by Chain4Travel AG, launched its mainnet in 2023 and was validated by travel and travel-tech companies whose business identity was verified on-chain. Its main application was Camino Messenger, a protocol for business-to-business travel distribution. This page tells the story of the project from 2021 to 2026.</p>
+
+        <nav class="mt-8 flex flex-wrap gap-2 text-sm" aria-label="Sections">
+            <a class="px-3 py-1.5 rounded-xl card-primary-header text-gray-300 hover:text-white" href="#thesis">Why a travel blockchain</a>
+            <a class="px-3 py-1.5 rounded-xl card-primary-header text-gray-300 hover:text-white" href="#timeline">Timeline</a>
+            <a class="px-3 py-1.5 rounded-xl card-primary-header text-gray-300 hover:text-white" href="#highlights">Highlights</a>
+            <a class="px-3 py-1.5 rounded-xl card-primary-header text-gray-300 hover:text-white" href="#partners">Partners and pilots</a>
+            <a class="px-3 py-1.5 rounded-xl card-primary-header text-gray-300 hover:text-white" href="#roadmap-2025">Roadmap 2025</a>
+            <a class="px-3 py-1.5 rounded-xl card-primary-header text-gray-300 hover:text-white" href="#milestones">2025-2026</a>
+            <a class="px-3 py-1.5 rounded-xl card-primary-header text-gray-300 hover:text-white" href="#events">Events</a>
+            <a class="px-3 py-1.5 rounded-xl card-primary-header text-gray-300 hover:text-white" href="#documents">Closing</a>
+        </nav>
+    </div>
+</div>
+
+<div id="thesis" class="max-w-screen-md px-8 mx-auto md:px-4 pt-20 scroll-mt-20">
+    <div class="text-caminoSky uppercase font-headline text-sm font-medium tracking-widest">The idea</div>
+    <h2 class="text-headline mt-2">Why a Layer 1 for travel</h2>
+    <div class="h-1 w-16 mt-5 rounded-full bg-gradient-to-r from-primary to-secondary"></div>
+    <p class="mt-6 text-gray-300">The project started from a diagnosis of travel distribution: decades-old platforms acting as gatekeepers, a large number of bilateral agreements and interfaces, and an oligopolistic structure that slowed innovation. The problems it identified were a centralized supply chain, a long time-to-market for new products, fragmented technology and legacy systems.</p>
+    <p class="mt-4 text-gray-300">The answer it proposed was a shared ledger operated by the industry itself:</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
+        <div class="card-primary rounded-2xl p-5"><div class="text-subtitle text-white">Travel companies as validators</div><p class="mt-2 text-sm text-gray-300">Verified through KYC/KYB checks recorded on-chain.</p></div>
+        <div class="card-primary rounded-2xl p-5"><div class="text-subtitle text-white">Unified data standards</div><p class="mt-2 text-sm text-gray-300">A company connected once and reached every counterparty using the same standard.</p></div>
+        <div class="card-primary rounded-2xl p-5"><div class="text-subtitle text-white">Open source, EVM-compatible</div><p class="mt-2 text-sm text-gray-300">Ethereum tools and contracts could be reused.</p></div>
+        <div class="card-primary rounded-2xl p-5"><div class="text-subtitle text-white">Fixed fees, micropayments</div><p class="mt-2 text-sm text-gray-300">Suited to high volumes of small business transactions, with smart-contract automation for settlement, ticketing and ancillary sales.</p></div>
+    </div>
+    <p class="mt-6 text-gray-300">The use cases it pursued included distribution, payment and settlement between companies, tokenized travel products, loyalty programmes, ancillary services, automation of booking and payment processes, verified reviews and digital identity.</p>
+</div>
+
+<div id="timeline" class="max-w-screen-md px-8 mx-auto md:px-4 pt-20 scroll-mt-20">
+    <div class="text-caminoSky uppercase font-headline text-sm font-medium tracking-widest">2021-2026</div>
+    <h2 class="text-headline mt-2">Timeline</h2>
+    <div class="h-1 w-16 mt-5 mb-10 rounded-full bg-gradient-to-r from-primary to-secondary"></div>
+    <ol class="list-none">
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q4 2021</div>
+            <div class="text-title">Chain4Travel AG founded</div>
+            <p class="mt-1 text-gray-300">Team formation and the start of development of Camino Network.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q2 2022</div>
+            <div class="text-title">Seed investment</div>
+            <p class="mt-1 text-gray-300">Closing of a 4.3M CHF seed round.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q2 2022</div>
+            <div class="text-title">Columbus testnet launch</div>
+            <p class="mt-1 text-gray-300">First B2B decentralized travel applications on the testnet.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-secondary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">June 2022</div>
+            <div class="text-title">{{ fileIcon | safe }}Litepaper</div>
+            <p class="mt-1 text-gray-300"><a class="text-caminoSky hover:underline" href="/static/docs/Chain4Travel_Litepaper_June.pdf">Litepaper, June 2022</a> (PDF), the first public description of the project. Superseded by the 2024 whitepaper.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q3 2022</div>
+            <div class="text-title">Private pre-sale of the CAM token</div>
+            <p class="mt-1 text-gray-300">Closing of the pre-sale with 4.6M CHF from 300+ entities.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">September 2022</div>
+            <div class="text-title">First Travel Un'chained conference</div>
+            <p class="mt-1 text-gray-300">The first edition of the conference took place in Palma de Mallorca.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q2 2023</div>
+            <div class="text-title">Mainnet launch</div>
+            <p class="mt-1 text-gray-300">Camino Network mainnet goes live, after a security audit by Hexens in January-February 2023.</p>
+            <p class="mt-2 text-gray-300">{{ fileIcon | safe }}<a class="text-caminoSky hover:underline" href="/static/docs/Camino_Network_Audit_Report.pdf">Camino Network Audit Report</a> (PDF, report published August 2023)</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div data-nosnippet>
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q3 2023</div>
+            <div class="text-title">Camino Network Foundation established</div>
             </div>
-            <div class="text-4xl xl:text-7xl font-headline font-medium my-3 md:my-6">
-                Camino Network since <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">2021</span>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q4 2023</div>
+            <div class="text-title">Camino Messenger proof of concept</div>
+            <p class="mt-1 text-gray-300">First presentation of Camino Messenger for B2B travel distribution.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-secondary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q1 2024</div>
+            <div class="text-title">{{ fileIcon | safe }}Whitepaper</div>
+            <p class="mt-1 text-gray-300"><a class="text-caminoSky hover:underline" href="/static/docs/Camino_Paper.pdf">Camino Network whitepaper</a> (PDF), first published in January 2024. Superseded by the white paper of 2025.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">April 2024</div>
+            <div class="text-title">First Decode Travel hackathon</div>
+            <p class="mt-1 text-gray-300">The first edition took place at w3.hub in Berlin from 23 to 26 April 2024, with more than 50 participants from over 10 countries.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">April 2024</div>
+            <div class="text-title">EURSH on the Columbus testnet</div>
+            <p class="mt-1 text-gray-300">EURSH, the euro stablecoin of SH Financial (Stanhope), was available on the Columbus testnet and was used as a payment currency in the Camino Messenger examples during 2024.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q2 2024</div>
+            <div class="text-title">CAM public sale</div>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q2 2024</div>
+            <div class="text-title">Camino Messenger pilots</div>
+            <p class="mt-1 text-gray-300">Pilots with anchor partners, seeded at the Decode Travel hackathon, on a beta version of Camino Messenger.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q3 2024</div>
+            <div class="text-title">Fireblocks integration</div>
+            <p class="mt-1 text-gray-300">Camino Network integrated Fireblocks, which gave CAM token holders direct connectivity through the Fireblocks platform.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q3 2024</div>
+            <div class="text-title">Outlier Ventures Ascent</div>
+            <p class="mt-1 text-gray-300">Camino Network was selected for the token launch accelerator program of Outlier Ventures. See <a class="text-caminoSky hover:underline" href="#partners">partners and pilots</a>.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">Q3 2024</div>
+            <div class="text-title">Camino Messenger live</div>
+            <p class="mt-1 text-gray-300">Camino Messenger goes live on mainnet.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">August-September 2024</div>
+            <div class="text-title">Camino Name Service on the Columbus testnet</div>
+            <p class="mt-1 text-gray-300">The Camino Name Service, human-readable .cam names for Camino Network addresses, built by <a class="text-caminoSky hover:underline" href="https://github.com/rajosch" target="_blank" rel="noopener noreferrer">@rajosch</a>, was deployed on the Columbus testnet in August and September 2024.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">January 2025</div>
+            <div class="text-title">Roadmap 2025</div>
+            <p class="mt-1 text-gray-300">The Camino Network Roadmap 2025 is published. See <a class="text-caminoSky hover:underline" href="#roadmap-2025">its contents</a>.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">February-May 2025</div>
+            <div class="text-title">Digital euro innovation platform</div>
+            <p class="mt-1 text-gray-300">Chain4Travel took part as a pioneer in the European Central Bank's innovation platform for the digital euro, which tested conditional payments against a simulated digital euro back end (<a class="text-caminoSky hover:underline" href="https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250505~00207689f9.en.html" target="_blank" rel="noopener noreferrer">ECB, 5 May 2025</a>). The team built a demo on the Columbus testnet in which simulated digital euro holdings were swapped for on-chain tokens through a bridge operated by validators.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-secondary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">April 2025</div>
+            <div class="text-title">{{ fileIcon | safe }}MiCA white paper</div>
+            <p class="mt-1 text-gray-300"><a class="text-caminoSky hover:underline" href="/static/docs/Camino_Network_Whitepaper.pdf">Camino Network white paper</a> (PDF, dated 5 March 2025, published April 2025), drawn up under the EU Markets in Crypto-Assets Regulation.</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">November 2025</div>
+            <div class="text-title">Camino bridge on testnets</div>
+            <p class="mt-1 text-gray-300">The Camino bridge, a lock-and-release token bridge for EVM chains in which a set of validators co-signed each transfer, was deployed on the Columbus, Ethereum Sepolia and BNB Smart Chain testnets on 4 November 2025 (<a class="text-caminoSky hover:underline" href="https://github.com/devest-app/camino-network-bridge" target="_blank" rel="noopener noreferrer">camino-network-bridge</a>). A reference ERC-20 contract for CAM on other EVM chains had been written earlier in 2025 (<a class="text-caminoSky hover:underline" href="https://github.com/chain4travel/bridged-camino" target="_blank" rel="noopener noreferrer">bridged-camino</a>).</p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div data-nosnippet>
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">2 June 2026</div>
+            <div class="text-title">Statement of the Camino Network Foundation</div>
+            <p class="mt-1 text-gray-300">The Foundation announces its orderly closure. <a class="text-caminoSky hover:underline" href="#foundation-statement">Full statement below</a>.</p>
             </div>
-            <p class="text-base lg:text-xl max-w-prose text-gray-300">
-                Camino Network was initiated by Chain4Travel AG in 2021; the mainnet launched in 2023. The history, events and blog of Chain4Travel are at <a class="text-caminoSky hover:underline" href="https://chain4travel.com/" target="_blank" rel="noopener noreferrer">chain4travel.com</a>.
-            </p>
+        </li>
+        <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
+            <div data-nosnippet>
+            <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
+            <div class="mb-1 text-sm font-medium text-gray-400">24 August 2026</div>
+            <div class="text-title">Final communication of the Camino Network Foundation</div>
+            <p class="mt-1 text-gray-300">CAM migration not taking place, liquidation underway. <a class="text-caminoSky hover:underline" href="#final-communication">Full text below</a>.</p>
+            </div>
+        </li>
+    </ol>
+</div>
+
+<div id="highlights" class="max-w-screen-md px-8 mx-auto md:px-4 pt-20 scroll-mt-20">
+    <div class="text-caminoSky uppercase font-headline text-sm font-medium tracking-widest">In numbers</div>
+    <h2 class="text-headline mt-2">Highlights</h2>
+    <div class="h-1 w-16 mt-5 rounded-full bg-gradient-to-r from-primary to-secondary"></div>
+    <dl class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="card-primary rounded-2xl p-5"><dt class="text-3xl font-headline font-medium text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary inline-block">200+</dt><dd class="mt-1 text-sm text-gray-300">brands and organisations onboarded, including Lufthansa Group, TUI, Eurowings and DERTOUR (June 2026)</dd></div>
+        <div class="card-primary rounded-2xl p-5"><dt class="text-3xl font-headline font-medium text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary inline-block">7 million+</dt><dd class="mt-1 text-sm text-gray-300">transactions on mainnet (June 2026)</dd></div>
+        <div class="card-primary rounded-2xl p-5"><dt class="text-3xl font-headline font-medium text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary inline-block">100,000+</dt><dd class="mt-1 text-sm text-gray-300">wallets created (June 2026)</dd></div>
+        <div class="card-primary rounded-2xl p-5"><dt class="text-3xl font-headline font-medium text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary inline-block">68</dt><dd class="mt-1 text-sm text-gray-300">active projects across hotel, airline, insurance and tour operator verticals (June 2026)</dd></div>
+        <div class="card-primary rounded-2xl p-5"><dt class="text-3xl font-headline font-medium text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary inline-block">4.6M CHF</dt><dd class="mt-1 text-sm text-gray-300">raised in the private pre-sale of 2022 from 300+ entities, after a 4.3M CHF seed round</dd></div>
+        <div class="card-primary rounded-2xl p-5"><dt class="text-3xl font-headline font-medium text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary inline-block">4</dt><dd class="mt-1 text-sm text-gray-300">editions of the Decode Travel hackathon in 2024 and 2025, in Berlin, Antalya, Crete and Barcelona</dd></div>
+    </dl>
+    <ul class="mt-8 space-y-2 text-gray-300 list-disc pl-5 marker:text-primary">
+        <li>In 2023 the project was presented at 25 conferences, and 200 companies expressed interest in the network, half of them preparing to run validators.</li>
+        <li>To simplify validator setup, the Camino node was listed on the Google Cloud Marketplace in 2023, later on AWS Marketplace, and on Huawei Cloud KooGallery in June 2024.</li>
+        <li>The first web3 travel hackathon was organised by DER Touristik Online, Lufthansa Group and Chain4Travel in Frankfurt in September 2023. Developers of DER Touristik Online built a platform for tokenizing sustainable aviation fuel on the Columbus testnet; the winning team, Dertorium, proposed a green token for loyalty and tracking.</li>
+    </ul>
+</div>
+
+<div id="partners" class="max-w-screen-md px-8 mx-auto md:px-4 pt-20 scroll-mt-20">
+    <div class="text-caminoSky uppercase font-headline text-sm font-medium tracking-widest">Who took part</div>
+    <h2 class="text-headline mt-2">Partners and pilots</h2>
+    <div class="h-1 w-16 mt-5 rounded-full bg-gradient-to-r from-primary to-secondary"></div>
+    <div class="card-primary rounded-2xl p-6 mt-8">
+        <h3 class="text-title">Validators, partners and pilot participants</h3>
+        <p class="mt-3 text-gray-300">AERTiCKET, Alpitour, Bentour, DER Touristik, Eurowings, Falkensteiner, Fraport, GIATA, Hexens, HLX, HolidayCheck, Hotelplan, Juniper, Lufthansa City Center, Lufthansa Group, Miles &amp; More, Sixt, Sunny Cars, TUI and Universal Beach Hotels.</p>
+    </div>
+
+    <h3 class="text-title mt-10">Applications and pilots</h3>
+    <ul class="mt-4 space-y-3 text-gray-300 list-disc pl-5 marker:text-primary">
+        <li><span class="text-white">Lufthansa Group</span> ran a proof of concept for flight content distribution on Camino Network (Travel Un'chained 2024).</li>
+        <li><span class="text-white">SWISS</span> and <span class="text-white">FinMont</span> presented a Lufthansa Group proof of concept for stablecoin B2B payments in markets outside the IATA settlement system (Travel Un'chained 2024).</li>
+        <li><span class="text-white">Triend</span> built a verified review system on Camino Network and was among the first dApps at the mainnet launch in 2023.</li>
+        <li><span class="text-white">Invia</span> used Camino Messenger to sell excursions (Travel Un'chained 2024).</li>
+        <li><span class="text-white">Avata</span> launched an on-chain cancel-for-any-reason travel insurance with Sleap.io (November 2024).</li>
+        <li><span class="text-white">AVRA</span>, a Greek destination management company, launched a crypto-only booking platform and joined Camino Messenger.</li>
+        <li><span class="text-white">GroundSync by 3LC</span> built airport turnaround coordination software that recorded ground-handling data on Camino Network.</li>
+        <li><span class="text-white">Bogowi</span> built a booking platform with NFT travel passes, token rewards and traveller votes on funding local conservation projects.</li>
+        <li><span class="text-white">SimpleVisa</span> connected its visa validation and visa ordering APIs to Camino Messenger.</li>
+        <li><span class="text-white">Sleap.io</span> built a hotel booking platform that sent encrypted stay requests to hotels over Camino Network and accepted crypto and fiat payments.</li>
+        <li><span class="text-white">VisitorApp</span> moved regional ticketing for attractions and experiences onto blockchain-backed tickets.</li>
+        <li><span class="text-white">1World Online</span>, <span class="text-white">Wetime AI</span> and <span class="text-white">GroundSync</span> presented their work on Camino Network at Travel Un'chained 2025.</li>
+    </ul>
+
+    <h3 class="text-title mt-10">Take-off Grant Program</h3>
+    <p class="mt-3 text-gray-300">The Take-off Grant Program, launched in 2023, funded teams and individuals building on Camino Network with CAM tokens, paid against agreed milestones, together with technical and marketing support. Its recipients were Avata, Bytepitch, DCM, DeVest, ListScouts, Sleap, VisitorApp and <a class="text-caminoSky hover:underline" href="https://github.com/rajosch" target="_blank" rel="noopener noreferrer">@rajosch</a> (Camino Name Service).</p>
+
+    <h3 class="text-title mt-10">Integrations and programmes</h3>
+    <ul class="mt-4 space-y-2 text-gray-300 list-disc pl-5 marker:text-primary">
+        <li>Hexens audited the network before mainnet and later ran a validator (2023).</li>
+        <li>Fireblocks integrated CAM (September 2024).</li>
+        <li>Outlier Ventures selected Camino Network for its Ascent token launch accelerator (September 2024).</li>
+        <li>SH Financial (Stanhope) announced three stablecoins for Camino Network (2022); its EURSH was used on the Columbus testnet in 2024.</li>
+        <li>Monerium partnered on the EURe stablecoin (announced December 2024).</li>
+    </ul>
+</div>
+
+<div id="roadmap-2025" class="max-w-screen-md px-8 mx-auto md:px-4 pt-20 scroll-mt-20">
+    <div class="text-caminoSky uppercase font-headline text-sm font-medium tracking-widest">January 2025</div>
+    <h2 class="text-headline mt-2">Roadmap 2025</h2>
+    <div class="h-1 w-16 mt-5 rounded-full bg-gradient-to-r from-primary to-secondary"></div>
+    <p class="mt-6 text-gray-300">The 2025 roadmap, published on 14 January 2025, included:</p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
+        <div class="card rounded-2xl p-5"><div class="text-subtitle text-white">Core infrastructure</div><p class="mt-2 text-sm text-gray-300">Automated testing frameworks; the Cairo phase of the protocol, with network independence, optimized fee structures and faster transactions.</p></div>
+        <div class="card rounded-2xl p-5"><div class="text-subtitle text-white">TravelFi</div><p class="mt-2 text-sm text-gray-300">Travel payment solutions with the EURe and EURSH stablecoins and further providers.</p></div>
+        <div class="card rounded-2xl p-5"><div class="text-subtitle text-white">Business tools</div><p class="mt-2 text-sm text-gray-300">Camino Suite 2.0 with MetaMask and Fireblocks integration and a fiat gateway; the Camino Name Service for .CAM names.</p></div>
+        <div class="card rounded-2xl p-5"><div class="text-subtitle text-white">Web3 travel solutions</div><p class="mt-2 text-sm text-gray-300">CLINKS one-click booking through standardized blockchain actions; digital ID for travel businesses.</p></div>
+        <div class="card rounded-2xl p-5"><div class="text-subtitle text-white">B2B communication</div><p class="mt-2 text-sm text-gray-300">New Camino Messenger message types and improved error handling; an upgraded CaminoScan explorer.</p></div>
+        <div class="card rounded-2xl p-5"><div class="text-subtitle text-white">On-chain governance</div><p class="mt-2 text-sm text-gray-300">Proposals and voting for validators, including transaction fee adjustments.</p></div>
+        <div class="card rounded-2xl p-5"><div class="text-subtitle text-white">Other infrastructure</div><p class="mt-2 text-sm text-gray-300">AI-powered integration tools, standardized APIs for travel operations, cross-chain communication.</p></div>
+        <div class="card rounded-2xl p-5"><div class="text-subtitle text-white">CAM accessibility</div><p class="mt-2 text-sm text-gray-300">Listings on further centralized exchanges and decentralized exchanges on Camino Network.</p></div>
+    </div>
+</div>
+
+<div id="milestones" class="max-w-screen-md px-8 mx-auto md:px-4 pt-20 scroll-mt-20">
+    <div class="text-caminoSky uppercase font-headline text-sm font-medium tracking-widest">2025-2026</div>
+    <h2 class="text-headline mt-2">Completed in 2025 and 2026</h2>
+    <div class="h-1 w-16 mt-5 rounded-full bg-gradient-to-r from-primary to-secondary"></div>
+    <ul class="mt-6 space-y-3 text-gray-300">
+        <li class="flex gap-4"><span class="w-28 shrink-0 text-sm text-caminoSky pt-0.5">January 2025</span><span>CAM listed on Gate.io and MEXC.</span></li>
+        <li class="flex gap-4"><span class="w-28 shrink-0 text-sm text-caminoSky pt-0.5">January 2025</span><span>EURe, the euro stablecoin by Monerium, added to the Camino wallet; from March 2025 Camino Messenger fees are documented in EURe.</span></li>
+        <li class="flex gap-4"><span class="w-28 shrink-0 text-sm text-caminoSky pt-0.5">February-May 2025</span><span>Chain4Travel took part as a pioneer in the <a class="text-caminoSky hover:underline" href="https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250505~00207689f9.en.html" target="_blank" rel="noopener noreferrer">ECB innovation platform for the digital euro</a>, with a demo on the Columbus testnet.</span></li>
+        <li class="flex gap-4"><span class="w-28 shrink-0 text-sm text-caminoSky pt-0.5">March 2025</span><span>Camino Messenger protocol <a class="text-caminoSky hover:underline" href="https://github.com/chain4travel/camino-messenger-protocol/releases/tag/release-11" target="_blank" rel="noopener noreferrer">release 11</a>: new message versions and address types.</span></li>
+        <li class="flex gap-4"><span class="w-28 shrink-0 text-sm text-caminoSky pt-0.5">March 2025</span><span>Reference ERC-20 contract for CAM on other EVM chains (<a class="text-caminoSky hover:underline" href="https://github.com/chain4travel/bridged-camino" target="_blank" rel="noopener noreferrer">bridged-camino</a>).</span></li>
+        <li class="flex gap-4"><span class="w-28 shrink-0 text-sm text-caminoSky pt-0.5">May 2025</span><span>General governance proposals enabled in the Camino voting application.</span></li>
+        <li class="flex gap-4"><span class="w-28 shrink-0 text-sm text-caminoSky pt-0.5">August 2025</span><span>Cairo network upgrade (<a class="text-caminoSky hover:underline" href="https://github.com/chain4travel/caminogo/releases/tag/v1.2.0" target="_blank" rel="noopener noreferrer">caminogo v1.2.0</a>), activated on the Columbus testnet on 16 July and on mainnet on 6 August 2025.</span></li>
+        <li class="flex gap-4"><span class="w-28 shrink-0 text-sm text-caminoSky pt-0.5">November 2025</span><span>Camino bridge deployed on the Columbus, Ethereum Sepolia and BNB Smart Chain testnets (<a class="text-caminoSky hover:underline" href="https://github.com/devest-app/camino-network-bridge" target="_blank" rel="noopener noreferrer">camino-network-bridge</a>).</span></li>
+        <li class="flex gap-4"><span class="w-28 shrink-0 text-sm text-caminoSky pt-0.5">November 2025</span><span>Camino Messenger protocol <a class="text-caminoSky hover:underline" href="https://github.com/chain4travel/camino-messenger-protocol/releases/tag/release-12" target="_blank" rel="noopener noreferrer">release 12</a>: structured error responses and error codes.</span></li>
+        <li class="flex gap-4"><span class="w-28 shrink-0 text-sm text-caminoSky pt-0.5">2025-2026</span><span>Chain4Travel took part in <a class="text-caminoSky hover:underline" href="https://ria.ee/en/state-information-system/electronic-identity-eid-and-trust-services/aptitude" target="_blank" rel="noopener noreferrer">APTITUDE</a>, an EU Large-Scale Pilot for the European Digital Identity Wallet, as a partner of use case 4.14 (SEDIT-X, seamless digital traveller experience).</span></li>
+        <li class="flex gap-4"><span class="w-28 shrink-0 text-sm text-caminoSky pt-0.5">May 2026</span><span>Camino Messenger protocol <a class="text-caminoSky hover:underline" href="https://github.com/chain4travel/camino-messenger-protocol/releases/tag/release-13" target="_blank" rel="noopener noreferrer">release 13</a>.</span></li>
+    </ul>
+</div>
+
+<div id="events" class="max-w-screen-md px-8 mx-auto md:px-4 pt-20 scroll-mt-20">
+    <div class="text-caminoSky uppercase font-headline text-sm font-medium tracking-widest">2022-2025</div>
+    <h2 class="text-headline mt-2">Events</h2>
+    <div class="h-1 w-16 mt-5 rounded-full bg-gradient-to-r from-primary to-secondary"></div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
+        <div class="card-primary rounded-2xl p-6">
+            <img class="w-full rounded-xl mb-5 aspect-[3/2] object-cover" src="/static/images/history/travel-unchained.webp" width="960" height="640" loading="lazy" alt="Guests of a Travel Un'chained conference at an evening reception on a poolside terrace">
+            <div class="text-title">Travel Un'chained Conference</div>
+            <p class="text-gray-300 my-4">The annual conference where travel and web3 leaders met to discuss the future of travel tech, from 2022 to 2025.</p>
+            <a class="text-caminoSky hover:underline" href="https://chain4travel.com/events/" target="_blank" rel="noopener noreferrer">Events archive</a>
+        </div>
+        <div class="card-primary rounded-2xl p-6">
+            <img class="w-full rounded-xl mb-5 aspect-[3/2] object-cover" src="/static/images/history/decode-travel.webp" width="960" height="640" loading="lazy" alt="Participants of a Decode Travel hackathon following a presentation in a brick-walled event room">
+            <div class="text-title">Decode Travel Hackathon</div>
+            <p class="text-gray-300 my-4">Four editions in 2024 and 2025, in Berlin, Antalya, Crete and Barcelona, brought together product managers, backend and blockchain developers to work on challenges posed by major travel companies.</p>
+            <a class="text-caminoSky hover:underline" href="https://chain4travel.com/decode-travel/" target="_blank" rel="noopener noreferrer">Decode Travel archive</a>
         </div>
     </div>
 </div>
 
-<div class="py-10 md:py-16" id="timeline">
-    <div class="max-w-screen-md px-8 mx-auto md:px-4">
-        <div class="mb-12 text-headline">Timeline</div>
-        <ol class="list-none">
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">Q4 2021</div>
-                <div class="text-title">Chain4Travel AG founded</div>
-                <p class="mt-1 text-gray-300">Team formation and the start of development of Camino Network.</p>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">Q2 2022</div>
-                <div class="text-title">Seed investment</div>
-                <p class="mt-1 text-gray-300">Closing of a 4.3M CHF seed round.</p>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">Q2 2022</div>
-                <div class="text-title">Columbus testnet launch</div>
-                <p class="mt-1 text-gray-300">First B2B decentralized travel applications on the testnet.</p>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">Q3 2022</div>
-                <div class="text-title">Private pre-sale of the CAM token</div>
-                <p class="mt-1 text-gray-300">Closing of the pre-sale with 4.6M CHF from 300+ entities.</p>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">2023</div>
-                <div class="text-title">Mainnet launch</div>
-                <p class="mt-1 text-gray-300">Camino Network mainnet goes live, after a <a class="text-caminoSky hover:underline" href="/web3-travel-ecosystem-audit-report/">security audit by Hexens</a>.</p>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">Q3 2023</div>
-                <div class="text-title">Camino Network Foundation established</div>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">Q4 2023</div>
-                <div class="text-title">Camino Messenger proof of concept</div>
-                <p class="mt-1 text-gray-300">First presentation of Camino Messenger for B2B travel distribution.</p>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">Q2 2024</div>
-                <div class="text-title">CAM public sale</div>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">Q2 2024</div>
-                <div class="text-title">Camino Messenger pilots</div>
-                <p class="mt-1 text-gray-300">Pilots with anchor partners, seeded at the Decode Travel hackathon, on a beta version of Camino Messenger.</p>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">Q3 2024</div>
-                <div class="text-title">Fireblocks integration</div>
-                <p class="mt-1 text-gray-300">Camino Network integrated Fireblocks, which gave CAM token holders direct connectivity through the Fireblocks platform (<a class="text-caminoSky hover:underline" href="https://cryptodaily.co.uk/2024/09/camino-network-enhances-token-access-through-fireblocks-integration" target="_blank" rel="noopener noreferrer">Crypto Daily, September 2024</a>).</p>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">Q3 2024</div>
-                <div class="text-title">Outlier Ventures Ascent</div>
-                <p class="mt-1 text-gray-300">Camino Network was selected for the token launch accelerator program of Outlier Ventures. See <a class="text-caminoSky hover:underline" href="/partners/#past-partnerships">past partnerships</a>.</p>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">Q3 2024</div>
-                <div class="text-title">Camino Messenger live</div>
-                <p class="mt-1 text-gray-300">Camino Messenger goes live on mainnet.</p>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">January 2025</div>
-                <div class="text-title">Roadmap 2025</div>
-                <p class="mt-1 text-gray-300">The <a class="text-caminoSky hover:underline" href="/camino-network-roadmap-2025/">Camino Network Roadmap 2025</a> is published.</p>
-            </li>
-            <li class="relative pl-8 pb-10 border-l-4 border-primary last:pb-0">
-                <div class="absolute bg-primary border-4 rounded-full w-7 h-7 border-gray-950 -left-4 top-0"></div>
-                <div class="mb-1 text-sm font-medium text-gray-400">2 June 2026</div>
-                <div class="text-title">Statement of the Camino Network Foundation</div>
-                <p class="mt-1 text-gray-300">The Foundation announces its orderly closure. <a class="text-caminoSky hover:underline" href="#foundation-statement">Full statement below</a>.</p>
-            </li>
-        </ol>
-    </div>
-</div>
-
-<div class="py-10 md:py-24" id="events">
-    <div class="max-w-screen-xl px-8 mx-auto md:px-4">
-        <div class="text-headline text-center">Events</div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
-            <div class="card rounded-2xl p-6 md:p-8">
-                <div class="relative">
-                    {% image "./src/static/images/decode-travel-image.png", "", "", "rounded-xl mb-6" %}
-                <svg class="h-8 absolute right-4 top-4" viewBox="0 0 216 32" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M9.33333 0L0 9.33333V22.6667L9.33333 32H22.6667L32 22.6667V9.33333L22.6667 0H9.33333ZM6.66699 16.0001L16.0003 25.3334L25.3337 16.0001L16.0003 6.66675L6.66699 16.0001Z" fill="#00F3B1"/><path d="M41.8541 7.00556H47.6546C50.0779 7.00556 51.874 7.77896 53.0426 9.32576C54.2113 10.8726 54.7957 13.0982 54.7957 16.0028C54.7957 18.9073 54.2113 21.133 53.0426 22.6798C51.874 24.2266 50.0779 25 47.6546 25H41.8541V7.00556ZM47.3968 21.958C48.5483 21.958 49.3905 21.5884 49.9233 20.8494C50.4561 20.1104 50.7224 19.0362 50.7224 17.6269V14.3529C50.7224 12.9607 50.4561 11.8952 49.9233 11.1561C49.3905 10.4171 48.5483 10.0476 47.3968 10.0476H45.6696V21.958H47.3968ZM56.6933 25V7.00556H68.1912V10.1765H60.5603V14.3013H67.9334V17.4722H60.5603V21.8291H68.1912V25H56.6933ZM77.2041 25.3094C74.798 25.3094 73.0106 24.5016 71.8419 22.886C70.6904 21.2533 70.1146 18.9589 70.1146 16.0028C70.1146 13.0467 70.6904 10.7608 71.8419 9.1453C73.0106 7.51257 74.798 6.6962 77.2041 6.6962C78.1322 6.6962 78.9486 6.8251 79.6532 7.0829C80.3751 7.32351 80.9938 7.66725 81.5094 8.1141C82.025 8.56095 82.4461 9.10233 82.7726 9.73824C83.1164 10.3741 83.3828 11.0874 83.5718 11.878L79.9626 12.7545C79.8595 12.3248 79.7392 11.9295 79.6017 11.5686C79.4642 11.2077 79.2837 10.8983 79.0603 10.6405C78.8541 10.3827 78.5877 10.1851 78.2611 10.0476C77.9518 9.89292 77.5737 9.81558 77.1268 9.81558C76.0784 9.81558 75.3308 10.2281 74.8839 11.053C74.4543 11.8608 74.2394 12.9865 74.2394 14.4302V17.5754C74.2394 19.019 74.4543 20.1534 74.8839 20.9783C75.3308 21.7861 76.0784 22.19 77.1268 22.19C78.0205 22.19 78.665 21.915 79.0603 21.365C79.4728 20.815 79.7736 20.1104 79.9626 19.2511L83.5718 20.1276C83.3828 20.9182 83.1164 21.6314 82.7726 22.2673C82.4461 22.9032 82.025 23.4532 81.5094 23.9172C80.9938 24.3641 80.3751 24.7078 79.6532 24.9484C78.9486 25.1891 78.1322 25.3094 77.2041 25.3094ZM91.2184 25.3094C88.8123 25.3094 87.0334 24.493 85.8819 22.8603C84.7476 21.2275 84.1805 18.9417 84.1805 16.0028C84.1805 13.0639 84.7476 10.778 85.8819 9.1453C87.0334 7.51257 88.8123 6.6962 91.2184 6.6962C93.6245 6.6962 95.3948 7.51257 96.5291 9.1453C97.6806 10.778 98.2563 13.0639 98.2563 16.0028C98.2563 18.9417 97.6806 21.2275 96.5291 22.8603C95.3948 24.493 93.6245 25.3094 91.2184 25.3094ZM91.2184 22.19C92.3183 22.19 93.0746 21.7861 93.487 20.9783C93.9167 20.1534 94.1315 19.0104 94.1315 17.5496V14.4302C94.1315 12.9865 93.9167 11.8608 93.487 11.053C93.0746 10.2281 92.3183 9.81558 91.2184 9.81558C90.1185 9.81558 89.3536 10.2281 88.924 11.053C88.5115 11.8608 88.3053 12.9865 88.3053 14.4302V17.5754C88.3053 19.019 88.5115 20.1534 88.924 20.9783C89.3536 21.7861 90.1185 22.19 91.2184 22.19ZM99.561 7.00556H105.362C107.785 7.00556 109.581 7.77896 110.75 9.32576C111.918 10.8726 112.503 13.0982 112.503 16.0028C112.503 18.9073 111.918 21.133 110.75 22.6798C109.581 24.2266 107.785 25 105.362 25H99.561V7.00556ZM105.104 21.958C106.255 21.958 107.097 21.5884 107.63 20.8494C108.163 20.1104 108.429 19.0362 108.429 17.6269V14.3529C108.429 12.9607 108.163 11.8952 107.63 11.1561C107.097 10.4171 106.255 10.0476 105.104 10.0476H103.376V21.958H105.104ZM114.4 25V7.00556H125.898V10.1765H118.267V14.3013H125.64V17.4722H118.267V21.8291H125.898V25H114.4Z" fill="black"/><path d="M137.021 8.8875V25H134.855V8.8875H128.849V7.00556H143.028V8.8875H137.021ZM147.117 25H144.951V7.00556H151.499C153.166 7.00556 154.438 7.46101 155.315 8.3719C156.191 9.28279 156.629 10.5546 156.629 12.1873C156.629 13.6482 156.251 14.8169 155.495 15.6934C154.739 16.5699 153.639 17.0769 152.195 17.2144L156.784 25H154.361L149.978 17.3176H147.117V25ZM151.448 15.4872C152.359 15.4872 153.063 15.2638 153.562 14.8169C154.077 14.3529 154.335 13.6998 154.335 12.8576V11.5171C154.335 10.6749 154.077 10.0304 153.562 9.58356C153.063 9.11952 152.359 8.8875 151.448 8.8875H147.117V15.4872H151.448ZM169.458 25L167.937 19.8698H161.621L160.1 25H157.857L163.374 7.00556H166.235L171.752 25H169.458ZM164.895 9.29998H164.663L162.136 17.9878H167.421L164.895 9.29998ZM177.749 25L172.412 7.00556H174.707L177.259 16.0028L179.193 22.8087H179.322L181.255 16.0028L183.807 7.00556H186.024L180.688 25H177.749ZM188.231 25V7.00556H199.317V8.8875H190.397V14.9458H199.007V16.8277H190.397V23.1181H199.317V25H188.231ZM203.431 25V7.00556H205.597V23.1181H214.13V25H203.431Z" fill="black"/></svg>   
-                </div>
-                <div class="text-subheadline">Decode Travel Hackathon</div>
-                <p class="text-gray-300 my-4">Four editions in 2024 and 2025, in Berlin, Antalya, Crete and Barcelona, brought together product managers, backend and blockchain developers to work on challenges posed by major travel companies.</p>
-                <a class="button" href="https://chain4travel.com/decode-travel/" target="_blank" rel="noopener noreferrer">Decode Travel archive ↗</a>
-            </div>
-            <div class="card rounded-2xl p-6 md:p-8">
-                <div class="relative">
-                    {% image "./src/static/images/travel-unchained-image.png", "", "", "rounded-xl mb-6" %}
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" class="h-14 absolute right-4 top-4" viewBox="0 0 487 245"><path fill="#111" d="M77.65 36.1v11.47H56.39v86.83l-11.04-.98-2.52 1.12-2.66-.14v-29.5l-.28-1.26.56-.84-1.11-12.45-.56-.7 1.4-3.35V47.57H19.05V30.23h58.3v3.21l-.41 1.26.7 1.4Zm80.13 14.54.84.56-.56 2.38v14.26l-12.45.98 1.68 11.47.56.42 5.6 26-.43 1.68 4.76 23.35H144.9L129.95 68.4l-1.96.42h-4.47l-2.24-.42-1.54.7L121 98.32l-.84 1.96.84 3.08v1.53l-.42 1.26.84 4.76-1.26.84 1.26 1.81-1.4 5.18v8.53l.42 3.77h-14.82l.42-4.47v-46.7l-1.68-21.68.56-12.72V30.5l.28-2.1h51.74l1.26 1.68-.42 1.54v19.01Zm-14.97 1.12.28-3.91-.28-3.22h-23.35v6.57l23.36.56Zm97.75 72.57.56 7.55-.56.56h-3.07l-7.42-1.12-1.81.28-2.94-3.07.28-5.32-1.12-.7v-1.12l.7-.7-2.52-4.05.7-2.1-4.47 1.12-3.5-.28-10.34.42-1.4-1.82-1.54 4.06-2.24 9.09-.56 4.9-13.84-1.27 5.31-44.04 6.16-32.58 1.4-4.34v-5.87l.97-1.12v-4.05l1.4-2.66.84-6.43 19.44.84.55 5.31 1.12 3.64 1.4 2.8.7.55v5.74l1.68 2.8-.28 3.07.98-.14 2.93 14.4 1.26 1.68 1.82 10.76 1.82 6.72-.42 1.11 2.8 10.5.83 5.03.28 4.89 1.4 2.66v.7l-.7 1.11.56 1.54.84 8.95ZM220.3 97.9l-6.57-42.08h-1.68l-3.64 33.13h1.26v.84l-2.24 4.9-1.26 4.47 2.94-.56 11.19-.7Zm76.67-67.53 14.54-1.12-7.4 54.95-.85 1.12-4.2 17.76v4.61l-5.44 25.45h-21.68l-.28-5.31-1.82-10.63-1.53-5.17.7-.98-6.58-35.94.14-1.54-3.21-18.6.28-4.05-2.8-13.28-.7-7.7h12.03l14.82 86.14 5.31-34.68 8.67-45.58v-5.45Zm91.88 87.95v14.54l-5.45-.28-2.1.42-1.25-.84-5.46.84h-34.95v-6.3l-1.12-4.89v-91.3l-1.26-.56h47.68l2.94 1.12v14.82l-2.24-.98h-26.85l-5.73.28-.84.84v9.79l.7 5.31v9.65l1.12.98H368l9.09-.98.28 6.01-.56.56.7 9.93H352.2l1.68 9.09v11.46l-.42 4.48.56 6h34.81Zm72.26-6.57v19.43h-49.92V30.93l-1.12-1.68h16.22l1.68 33.56v28.66l-.98 22.23 1.12.98 33-2.93Z"/><path fill="#FA6400" fill-rule="evenodd" d="M477.48 157.3H11.73L1 170.78l22.43-4.44-15.22 10.8L1 203.83l22.43-15.26L1 213.99l20.82-5.08-15.22 16.52 13.62 8.9-9.8 10.37h466.55l7-8h-20.03l15.22-11.27 7.2-26.7L463.95 214l22.43-25.42-20.83 5.08 15.22-16.52-13.62-8.9 10.33-10.92Z" clip-rule="evenodd"/><g filter="url(#a)"><path fill="#fff" d="M74.84 180.66h7.04l-.4 2.6v38.41H64.31l-4.57.34v-6.08l-.22-.68.67-4.73v-29.86h5.58v18.53l.68 8.34-.23.28-.45 8h8.56l.5-.67v-34.48Zm49.29 25.01.06 1.58-.17.22v8.68l-.45.17v3.15l.22 1.64h-4.96l-10.2-25.8v25.63h-5.51l-.62-3.55.34-.34-.96-10.08.28-1.13v-24l-.28-1.68h4.34l.28-.28.67.28 1.3-.28 1.13 4.44.79.8 1.74 4.56.62.33-.28.34.96 1.92-.17.33 4.62 11.6.45.63v-2.93l-.96-9.8.28-.34v-5.35l-.45-.28.45-.4v-5.57h5.92v13.68l.45.45-.34.85.45.68v9.85Zm26.77-22.98v.85l-.05.67-1.41 6.03-4.62-.45-1.46-7.38v-.56l.84-1.3 1.18-1.13 1.36-.73h1.3l1.29.85 1.01 1.4.56 1.75Zm39.67 20.9v16.84l-.4.4-5-.46h-12.23l-2.37.12-.33-2.43-.46-5.52v-4.73l-.22-1.12.28-2.93-.34-1.02v-5.4l.57-1.92v-5.52l-.68-.79.4-.34v-9.46h18.53l1.01-.17 1.01.96-.33 1.3v15.37l-1.47-.22-1.01-.5-.51.05-.28-.45-1.02.28h-.62l-1.18-.34v-7.15l.23-.96v-2.54h-8.79v2.99l.79 8.22-.34.8v12.55l-.28.28.45.46-.34.95v.96l.34.17-.17 2.25 1.86.28h7.21v-9.8l5.69-1.46Zm44.1 17.97h-8.62l.62-.85.28-1.24-1.13-16.22h-6.76l-.67.5.73 18.2-1.02-.4h-6.02l-1.58-28.16V178.8h7.04l1.07 17.01h7.77l.51-.73v-1.4l-.62-3.72v-9.24l-.22-2.14 2.3.11 4.57-.4.34.8-.12 1.4.62 6.48.68 14.7v11.21l-.28 6.88.4.9.1.9Zm40.76-3.21.22 3.04-.22.22h-1.24l-2.99-.45-.73.12-1.18-1.24.1-2.14-.44-.29v-.45l.28-.28-1.01-1.63.28-.85-1.8.45-1.41-.1-4.17.16-.56-.73-.62 1.63-.9 3.66-.23 1.97-5.58-.5 2.14-17.75 2.48-13.12.56-1.75v-2.36l.4-.45v-1.64l.56-1.07.34-2.59 7.83.34.22 2.14.46 1.47.56 1.12.28.23v2.3l.68 1.13-.12 1.24.4-.05 1.18 5.8.5.67.74 4.34.73 2.7-.17.46 1.13 4.22.34 2.03.11 1.97.56 1.07v.28l-.28.45.23.62.34 3.6Zm-8.17-10.65-2.65-16.95h-.68l-1.46 13.35h.5v.33l-.9 1.97-.5 1.8 1.18-.22 4.5-.28Zm28.7-27.43h6.77v36.1l-.51 5.98-6.82-.9V181l-.5-.17 1.06-.56Zm49.93 13.57.56 10.82.23.22-.29.85.17.17-.33 5.69.39.62-.4.17v.62l.45.22-.44.56-.29 1.13-.22 6.42h-6.42l-.34-.67.17-.51-2.09-4.34-2.87-6.7-3.1-8.06-1.18-3.77v3.94l.34.8-.28 1.63.45 3.38-.06.44.17.4-.45 12.79-.96.28h-2.2l-.28-.28-.45.16h-1.24l-.84-.16-.96-26.65v-7.88l.68-6.25 1.4.28h2.88l.95-.34 4.23 9.35.34.22-.12.23.62 1.35.06.68 1.91 4 3.1 8.95.28.28-1-23.54.5-1.35h5.91l.68 7.04v1.63l.45 4.23.23.22v.56l-.34.17Zm40.82 18.09-.67 5.57.17 2.48h-19.6l-.9-18.53v-13.69l-.74-1.18.45-.57v-6.25h19.6l.23.68v2.65l-.17.56.68 2.93h-3.94l-9.7.5-.44.29-.06 1.01-.62.34.68 7.2 3.49-.22 2.03.23 3.77.79v2.3l-.4 1.58.4.8v1.17l-9.3.51-.22.56-.28 1.98v1.57l.28.57v4.9l.68.34h9.18l1.35-.4 4.05-.67Zm40.66-26.42v31.26l-.45.4-1.74 2.3-1.24 1.97-4.5-.22h-14.77l.34-.23v-3.26l-.34-2.88.4.06.67-.22.8.45 1.9-.12V187.2l-.27-1.24-3.44.28-.4-.17.23-.62v-3.27l-.23-2.98 19.1 1.01 1.01 1.64 2.93 3.66Zm-9.12 29.96 3.2-.22-.78-9.86-.34-2.3.5-.18-.61-5.63v-4l.56-7.38h-6.53l.4 3.55v26.02h3.6Z"/></g><defs><filter id="a" width="367.86" height="49.04" x="59.52" y="178.3" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feColorMatrix in="SourceAlpha" result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"/><feOffset dy="4.99"/><feComposite in2="hardAlpha" operator="out"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.63 0"/><feBlend in2="BackgroundImageFix" result="effect1_dropShadow_623_4999"/><feBlend in="SourceGraphic" in2="effect1_dropShadow_623_4999" result="shape"/></filter></defs></svg>
-                </div>
-                <div class="text-subheadline">Travel Un'chained Conference</div>
-                <p class="text-gray-300 my-4">The annual conference where travel and web3 leaders met to discuss the future of travel tech, from 2022 to 2025.</p>
-                <a class="button" href="https://chain4travel.com/events/" target="_blank" rel="noopener noreferrer">Events archive ↗</a>
-            </div>
-        </div>
-        <div class="flex flex-wrap justify-center gap-3 mt-10">
-            <a class="button-secondary" href="/blog/">Blog</a>
-            <a class="button-secondary" href="/news/">Press coverage</a>
-            <a class="button-secondary" href="/partners/#built-on-camino">Built on Camino</a>
-        </div>
-    </div>
-</div>
-
-<div class="py-10 md:py-24 border-t border-gray-800" id="foundation-statement">
-    <div class="max-w-screen-md px-8 mx-auto md:px-4">
-        <div class="text-sm font-medium tracking-widest uppercase text-caminoSky font-headline">2 June 2026 · Camino Network Foundation</div>
-        <h2 class="text-headline mt-4">A Message to the Camino Community: What Comes Next</h2>
-    </div>
-    <div class="max-w-screen-md px-8 mx-auto md:px-4 mt-8 prose prose-invert prose-headings:font-medium prose-headings:font-headline prose-p:text-gray-300 prose-li:text-gray-300 prose-strong:text-white">
-
-
-            <p>The Camino Network validator community gathered for a governance vote that has shaped the future of everything we have built together. After presenting three paths forward, the validators have decided that the Camino Network Foundation will pursue an orderly closure.</p>
+<div id="documents" class="max-w-screen-md px-8 mx-auto md:px-4 pt-20 pb-24 scroll-mt-20" data-nosnippet>
+    <div class="text-caminoSky uppercase font-headline text-sm font-medium tracking-widest">June-August 2026</div>
+    <h2 class="text-headline mt-2">The Camino Network Foundation Is Closing</h2>
+    <div class="h-1 w-16 mt-5 rounded-full bg-gradient-to-r from-primary to-secondary"></div>
+    <details id="foundation-statement" class="group mt-6 rounded-2xl border border-white/10 bg-gray-900/80 scroll-mt-20">
+        <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden p-6 md:p-8">
+            <div class="text-xs md:text-sm font-medium tracking-widest uppercase text-caminoSky font-headline">Statement · 2 June 2026 · Camino Network Foundation</div>
+            <div class="text-title mt-3">A Message to the Camino Community: What Comes Next</div>
+            <p class="mt-3 text-sm text-gray-400 line-clamp-3 group-open:hidden">The Camino Network validator community gathered for a governance vote that has shaped the future of everything we have built together. After presenting three paths forward, the validators have decided that the Camino Network Foundation will pursue an orderly closure.</p>
+            <span class="mt-4 inline-block text-sm text-caminoSky group-open:hidden">Read the full text</span>
+            <span class="mt-4 hidden text-sm text-caminoSky group-open:inline-block">Close</span>
+        </summary>
+        <div class="px-6 md:px-8 pb-8">
+            <figure class="relative pl-6">
+                <span class="absolute left-0 top-0 bottom-0 w-1 rounded-full bg-gradient-to-b from-primary to-secondary" aria-hidden="true"></span>
+                <div class="prose prose-invert prose-sm max-w-prose prose-p:text-gray-300 prose-li:text-gray-300 prose-strong:text-white prose-hr:border-white/10">
+<p>The Camino Network validator community gathered for a governance vote that has shaped the future of everything we have built together. After presenting three paths forward, the validators have decided that the Camino Network Foundation will pursue an orderly closure.</p>
 
             <p>This was not an easy outcome to reach or to communicate. We want to be transparent about what it means, what happens next, and what options remain open to everyone who has supported this network.</p>
 
             <hr>
 
-            <h2>What we built together</h2>
+            <p class="!mt-7 !mb-2 font-headline font-medium text-white text-base">What we built together</p>
 
             <p>Before we talk about endings, it is worth taking a moment to recognise what this community has achieved.</p>
 
@@ -167,13 +343,13 @@ keywords:       Camino Network, history, timeline
 
             <hr>
 
-            <h2>Why the Foundation is closing</h2>
+            <p class="!mt-7 !mb-2 font-headline font-medium text-white text-base">Why the Foundation is closing</p>
 
             <p>The Foundation's treasury is exhausted. With Q1 and Q2 2026 invoices still outstanding, we had approximately six weeks of runway remaining at the time of the vote. The vote did not reach the quorum required to proceed with either the 3-Year Continuity paid through an annual validator fee. Under the governance rules agreed upon before the vote, this triggers the orderly closure of the Foundation.</p>
 
             <hr>
 
-            <h2>What orderly closure means</h2>
+            <p class="!mt-7 !mb-2 font-headline font-medium text-white text-base">What orderly closure means</p>
 
             <p>The Foundation will begin a structured wind-down immediately. Concretely:</p>
 
@@ -188,7 +364,7 @@ keywords:       Camino Network, history, timeline
 
             <hr>
 
-            <h2>An option for token holders: migrate CAM to Ethereum</h2>
+            <p class="!mt-7 !mb-2 font-headline font-medium text-white text-base">An option for token holders: migrate CAM to Ethereum</p>
 
             <p>As part of today's validator assembly, Travel Token Marketplace (TTM GmbH) presented an optional and voluntary migration pathway for CAM token holders who want to preserve the tradability of their tokens.</p>
 
@@ -207,15 +383,11 @@ keywords:       Camino Network, history, timeline
 
             <p>This option is entirely voluntary. No validator or investor is obligated to participate. If you would like to explore this option or stay informed as it develops, you can sign up to this email address from Travel Token Marketplace who will reach out to all parties interested in the coming weeks:</p>
 
-            <p>
-                <s>→ Sign up for the CAM migration</s>
-            </p>
-
-            <p>The migration only proceeds if the minimum threshold is reached before <strong>31 July 2026</strong> <em>(deadline extended from 30 June 2026)</em>, so signing up is the right first step to understand whether this path will be viable.<br><em>(Update, <strong>24 August 2026</strong>: TTM GmbH has informed us that the migration did not receive the required quorum and will not take place.)</em></p>
+            <p>The migration only proceeds if the minimum threshold is reached before <strong>31 July 2026</strong> <em>(deadline extended from 30 June 2026)</em>, so signing up is the right first step to understand whether this path will be viable.</p>
 
             <hr>
 
-            <h2>Thank you</h2>
+            <p class="!mt-7 !mb-2 font-headline font-medium text-white text-base">Thank you</p>
 
             <p>To every validator who ran a node, every partner who built on Camino, every team that shipped a live project, and every investor who believed in the vision of a decentralised travel industry — thank you.</p>
 
@@ -223,5 +395,36 @@ keywords:       Camino Network, history, timeline
 
             <p>If you have questions about the closure process, please reach out directly to the Foundation.</p>
             <p><strong>The Camino Network Foundation</strong></p>
-    </div>
+                </div>
+            </figure>
+        </div>
+    </details>
+    <details id="final-communication" class="group mt-6 rounded-2xl border border-white/10 bg-gray-900/80 scroll-mt-20">
+        <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden p-6 md:p-8">
+            <div class="text-xs md:text-sm font-medium tracking-widest uppercase text-caminoSky font-headline">Email · 24 August 2026 · Camino Network Foundation</div>
+            <div class="text-title mt-3">Farewell: The Camino Network Foundation Is Closing</div>
+            <p class="mt-3 text-sm text-gray-400 line-clamp-3 group-open:hidden">As announced in our previous email, the Camino Network Foundation officially ceased its operational activities as of 30 June 2026. The formal liquidation of the Foundation has been initiated with the relevant Swiss authorities and is currently underway.</p>
+            <span class="mt-4 inline-block text-sm text-caminoSky group-open:hidden">Read the full text</span>
+            <span class="mt-4 hidden text-sm text-caminoSky group-open:inline-block">Close</span>
+        </summary>
+        <div class="px-6 md:px-8 pb-8">
+            <figure class="relative pl-6">
+                <span class="absolute left-0 top-0 bottom-0 w-1 rounded-full bg-gradient-to-b from-primary to-secondary" aria-hidden="true"></span>
+                <div class="prose prose-invert prose-sm max-w-prose prose-p:text-gray-300 prose-li:text-gray-300 prose-strong:text-white prose-hr:border-white/10">
+<p>Dear Camino Validators, Investors and Supporters,</p>
+            <p>As announced in our previous email, the Camino Network Foundation officially ceased its operational activities as of 30 June 2026. The formal liquidation of the Foundation has been initiated with the relevant Swiss authorities and is currently underway.</p>
+            <p>In the meantime, TTM has informed us that the proposed migration of CAM tokens to another network did not receive the required quorum. As a result, the CAM token migration will not take place.</p>
+            <p>In addition, Gate.com and Bitpanda delisted the CAM token a few days ago.</p>
+            <p>The Camino Network blockchain remains technically operational for the time being, as a sufficient number of validators continue to participate in the network. However, the Camino Network Foundation no longer provides any governance, coordination, development or technical support.</p>
+            <p>Upon completion of the liquidation, all activities of the Camino Network Foundation in relation to the project will cease. This email therefore serves as our final communication. Our website and social media channels will also be taken offline shortly. No further communications or updates from the Foundation are planned.</p>
+            <p>We would like to take this opportunity to once again sincerely thank you for your support and commitment to the Camino Network.</p>
+            <p>We remain convinced that blockchain technology has the potential to transform the tourism industry in a meaningful and lasting way. We will continue to follow the evolution of this technology and its applications across the tourism sector with great interest.</p>
+            <p>Kind regards,</p>
+            <p><strong>The Camino Network Foundation</strong></p>
+                </div>
+            </figure>
+        </div>
+    </details>
 </div>
+
+<script src="/static/js/open-details.js?v={% version %}" defer></script>
