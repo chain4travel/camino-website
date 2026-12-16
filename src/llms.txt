@@ -5,7 +5,7 @@
 ## Pages
 
 - [History](https://camino.network/history/): timeline 2021-2026 with the project documents, highlights, partners and pilots, the 2025 roadmap, the milestones of 2025 and 2026, and events.
-- [Resources & tools](https://camino.network/developer/): network parameters, source code, published tools and endpoints, how validation worked, CAM token supply and documents, Camino Messenger and brand assets.
+- [Resources & tools](https://camino.network/developer/): wallet and explorer as published, network parameters, source code, published endpoints, how validation worked, CAM token supply and documents, Camino Messenger and brand assets.
 - [Imprint](https://camino.network/imprint/): legal information about this website.
 
 ## Documents
